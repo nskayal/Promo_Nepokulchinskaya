@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="script\script.js" defer></script>
+
+
+</head>
+<body>
+    <div class="screen">
+    <header>
+        
+         <div class="container">
+        <div class="logo">
+            <a href="#">
+                <img style="width: 20%; height: 20%;" src="img/logo.png" alt="Logo">
+                <span>Tempus</span>
+            </a>
+        </div>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#features">Функции</a></li>
+                <li><a href="#interface">Интерфейс</a></li>
+                <li><a href="#download">Скачать</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#try" class="btntry">
+                Попробовать бесплатно
+            </a>
+        </div>
+    </div>
+    </header>
+        
+    <main>
+    <div class="hero-content">
+            <h1>
+                Управляйте<br> временем<br>
+                Достигайте большего
+            </h1>
+
+            <p style="max-width: 600px;">
+                Tempus — умный планировщик с ИИ, который помогает
+                расставлять приоритеты, строить фокус и работать
+                продуктивно каждый день.
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn1">Начать бесплатно</a>
+                <a href="#" class="btn2">Посмотреть демо</a>
+            </div>
+        </div>
+
+    <section class="block hidden">
+
+        <div class="txt">
+            <h2 class="counter" data-target="50000">0</h2>
+            <p>Активных пользователей</p>
+        </div>
+
+        <div class="txt">
+            <div class="txtstar">
+            <h2 class="counter" data-target="4.9">0</h2> <div class="stars">
+                <div class="star"></div></div>
+            </div>
+            <p>Средняя оценка  в App Store</p>
+        </div>
+
+        <div class="txt">
+            <h2 class="counter" data-target="38">0</h2>
+            <p>Рост продуктивности</p>
+        </div>
+
+        <div class="txt">
+            <h2 class="counter" data-target="2000000">0</h2>
+            <p>Задач выполнено</p>
+        </div>
+        
+    </section>
+    </div>
+
+    <section id="about" class="hidden">  
+        <div class="aboutcontent">
+            <div class="abouttxt">
+
+        <h3>О НАС</h3>
+        <h2>Умный  помощник, который <a style="color: #FE6333;">понимает</a> Вас</h2>
+
+        <p>Tempus - это не просто планировщик. Это персональный ИИ-ассистент, который анализирует вашу нагрузку, предлагает оптимальное расписание и помогает сохранять баланс между работой и отдыхом.</p>
+
+        <p>Мы создали Tempus, потому что верим: каждый человек заслуживает  инструмента, который думает вместе с ним, а не просто хранит списки дел.</p>
+            <div class="buttons">
+                <a href="#" class="btn1">Узнать больше</a>
+            </div>
+            </div>
+        <div class="aboutimg">
+        <img src="img/task.jpg" alt="task">
+        </div>
+        </div>
+    </section>
+
+    <section id="features" class="hidden">
+        <div class="featurescontent">
+            <h3>ФУНКЦИИ</h3>
+            <h2>Всё, что нужно для <a style="color: #FE6333;">продуктивности</a></h2>
+
+            <div class="features-grid">
+                <div class="features-top">
+                <div class="feature-card large">
+                    <img class="icon" src="img\AI.svg" alt="ИИ">
+                    <h4>ИИ-ассистент</h4>
+                    <p style="color: white;">Анализирует нагрузку, предупреждает о перегрузке<br> и предлагает оптимальный порядок задач с учётом дедлайнов и ваших привычек.</p>
+                    <img style="max-width: 672px; display: block; margin: 48px auto 0;" src="img\Groupsms.png" alt="Чат">
+                </div>
+
+                <div class="feature-card large dark">
+                    <img class="icon" src="img\Clock.svg" alt="Таймер">
+                    <h4>Фокус-режим</h4>
+                    <p style="color: white;">Встроенный таймер с настраиваемыми интервалами, историей сессий и автоматическими перерывами. </p>
+                    <img style="max-width: 256px; display: block; margin: 48px auto 0;" src="img\Groupfocus.png" alt="Таймер">
+                </div>
+                </div>
+                <div class="small-cards">
+                <div class="feature-card">
+                    <img class="icon" src="img\Icontask.svg" alt="Задачи">
+                    <h4>Менеджер задач</h4>
+                    <p>Задачи с приоритетами, подзадачами, дедлайнами и повторениями. Быстрый поиск и фильтрация. </p>
+                </div>
+
+                <div class="feature-card">
+                    <img class="icon" src="img\calendar.svg" alt="Календарь">
+                    <h4>Календарь</h4>
+                    <p>Вид по дням, неделям и месяцам с цветными блоками задач.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img class="icon" src="img\Trending up.svg" alt="Привычки">
+                    <h4>Трекер привычек</h4>
+                    <p>Формируйте полезные привычки. Наглядные графики и недельный прогресс мотивирует не сбиваться с пути.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img class="icon" src="img\Star.svg" alt="Статистика">
+                    <h4>Статистика</h4>
+                    <p>Отслеживайте продуктивность за неделю и месяц. Узнайте, когда вы работаете лучше всего.</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interface" class="hidden"> 
+        <div class="interfacecontent"> 
+            <h3>ИНТЕРФЕЙС</h3>
+            <h2>Красиво. Просто. <a style="color: #FE6333;">Функционально.</a></h2>
+
+            <div class="screensi">
+
+            <div class="screeni left">
+                <img src="img\calend.jpg" alt="Календарь">
+                <h4>Календарь</h4>
+            </div>
+
+            <div class="screeni center">
+                <img src="img\focus.jpg" alt="Фокус-режим">
+                <h4>Фокус-режим</h4>
+            </div>
+
+            <div class="screeni right">
+                <img src="img\taski.jpg" alt="Менеджер задач">
+                <h4>Менеджер задач</h4>
+            </div>
+
+        </div>
+        </div>
+    </section>
+
+    <section id="download" class="hidden">
+        <div class="downloadcontent">
+            <h3>ДОСТУПНО ВЕЗДЕ</h3>
+            <h2>Скачайте Tempus прямо сейчас.</h2>
+            <p>Доступно на IOS, Android и в вашем браузере. Синхронизация  между  всеми устройствами.</p>
+
+            <div class="downloadblock">
+                <div class="dblock">
+                    <img src="img\Smartphone.svg" alt="Телефон">
+
+                    <div class="dtxt">
+                    <p>Загрузить в</p>
+                    <h4>App Store</h4>
+                    </div>
+                </div>
+
+                <div class="dblock">
+                    <img src="img\Smartphone.svg" alt="Телефон">
+
+                    <div class="dtxt">
+                    <p>Загрузить в</p>
+                    <h4>Google play</h4>
+                    </div>
+                </div>
+
+                <div class="dblock">
+                    <img src="img\Monitor.svg" alt="Телефон">
+
+                    <div class="dtxt">
+                    <p>Открыть в</p>
+                    <h4>Браузере</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="hidden">
+        <div class="contactscontent">
+            <div class="conblock"> 
+
+            <h3>КОНТАКТЫ</h3>
+            <h2>Есть вопросы? <a style="color: #FE6333;">Напишите нам</a></h2>
+            <p>Мы всегда рады помочь. Ответим в течение одного рабочего дня.</p>
+
+            <div class="logoblock">
+                <img src="img\mail.svg" alt="mail">
+
+                <div class="ltxt">
+                    <h4>Email</h4>
+                    <p>tempus@mail.ru</p>
+                </div>
+            </div>
+            
+            <div class="logoblock">
+                <img src="img\teleg.svg" alt="telegram">
+
+                <div class="ltxt">
+                    <h4>Telegram</h4>
+                    <p>@tempus</p>
+                </div>
+            </div>
+            </div>
+
+            <div class="smsblock">
+                <h4>Отправить  сообщение</h4>
+
+                <form>
+
+                <label for="name">Имя</label>
+                <input type="text" id="name" placeholder="Введите имя...">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Введите email...">
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" placeholder="Опишите ваш вопрос"></textarea>
+
+                <button type="submit">Отправить</button>
+
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+    </main>
+
+    <footer class="hidden">
+
+        <div class="fblock">
+            <div class="logotempus">
+                <img src="img\logo.png" alt="logo">
+                <h2>Tempus</h2>
+            </div>
+        <p style="margin-bottom: 180px; color: #FE6333;">Умный помощник по управлению временем. Достигайте большего каждый день.</p>
+
+        <p style="font-size: 14px;">© Непокульчинская Валерия. Все права защищены</p>
+        </div>
+
+        <div class="fblock2"> 
+
+            <nav class="fmenu">
+                <a href="#about">О нас</a>
+                <a href="#download">Скачать</a>
+                <a>Тарифы</a>
+                <a href="#features">Функции</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="flogo">
+            <img src="img\Social Icons-3.svg" alt="logo">
+            <img src="img\Social Icons-2.svg" alt="logo">
+            <img src="img\Social Icons-1.svg" alt="logo">
+        </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>
